@@ -1,0 +1,2 @@
+C:/Users/hacke/Desktop/UTJMOVIL/build/flutter/android/app/.cxx/RelWithDebInfo/5l40731n/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/hacke/Desktop/UTJMOVIL/build/flutter/android/app/.cxx/RelWithDebInfo/5l40731n/armeabi-v7a/CMakeFiles/rebuild_cache.dir
